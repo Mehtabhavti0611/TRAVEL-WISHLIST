@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>My Travel Wishlist Reviews</title>
+<style>
+    body {
+        font-family: Arial,  sans-serif;
+        background-color: aliceblue;
+        margin: 30px;
+            
+  background: url('Screenshot 2025-10-29 213526.png') no-repeat;
+    background-size: cover;
+    background-position: center;
+    height:100vh;
+    
+}
+    
+    h1,h2 
+    {
+        text-align: center;
+        color: black;
+
+    }
+    .destination,review-form
+    {
+        background-color: #fff;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        margin: 20px auto;
+        max-width: 700px;
+    }
+     img {
+      width: 100%;
+      border-radius: 8px;
+    }
+    .destination h3 {
+      color: #0066cc;
+    }
+    .review-form input, .review-form textarea, .review-form select {
+      width: 50%;
+      padding: 10px;
+      margin: 8px 300px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      align-items: center;
+    }
+    .review-form button {
+      background-color: #0077cc;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+       margin: 8px 300px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    .review-form button:hover {
+      background-color: #005fa3;
+    }
+    .review {
+      border-top: 1px solid #ddd;
+      padding: 10px 0;
+    }
+ 
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  background-color: whitesmoke;
+}
+li{
+  float:right;
+}
+li a{
+  display: block;
+  color:grey;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+li a:hover{
+  background-color:pink;
+}
+.logo img{
+  
+  width:auto
+}
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: whitesmoke;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  z-index: 1000;
+}
+
+.navbar{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+ width: 100%;
+box-sizing: border-box;
+}
+</style>
+</head>
+
+<body>
+<nav>
+  <div class="navbar">
+    <div class="logo">
+       <img src="bucket list logo.png" style="height:50px; margin-right: 80px;">
+      </div>
+      <ul>
+<li>
+ <a href="reviews.html" class="active"> REVIEWS</a></li> 
+  <li><a  href="my bookings.html"> MY BOOKINGS</a> </li>
+<li>  <a href="sign in.html"  > SIGN IN</a></li>
+   <li> <a href="destination.html"> DESTINATIONS</a></li>
+         <li><a href="home01.html" > HOME </a></li>
+</div>
+</ul>
+</nav> <br> <br> <pre></pre>
+<h1>🌟 Travel  Reviews 🌟 </h1>
+  <p style="text-align:center;">Places I dream to visit and what others think about them!</p>
+<div class="review-form">
+    <h2>Leave Your Travel Review</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required><br>
+      <input type="text" placeholder="Destination Name" required><br>
+      <select required>
+        <option value="">Rating (1–5 Stars)</option>
+        <option>⭐️</option>
+        <option>⭐️⭐️</option>
+        <option>⭐️⭐️⭐️</option>
+        <option>⭐️⭐️⭐️⭐️</option>
+        <option>⭐️⭐️⭐️⭐️⭐️</option>
+      </select><br>
+      <textarea rows="4" placeholder="Write your travel review..." required></textarea><br>
+      <button type="submit">Submit Review</button>
+    </form>
+  </div>
+  <footer>
+        <p style="text-align: center; padding: 10px 0; background-color: skyblue: margin-top: 20px;">
+            &copy; 2024 Travel wishlist. All rights reserved.
+        </p>
+    </footer></body>
+</html>

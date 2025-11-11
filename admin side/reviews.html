@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>My Travel Wishlist Reviews</title>
+  <script>
+function approveReview(name) {
+  alert("✅ Review by " + name + " has been approved successfully!");
+}
+
+function rejectReview(name) {
+  alert("❌ Review by " + name + " has been rejected.");
+}
+
+function deleteReview(name) {
+  alert("🗑️ Review by " + name + " has been deleted.");
+}
+</script>
+
+<style>
+  
+  body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    padding: 20px;
+     background: url('Screenshot 2025-10-29 194812.png') no-repeat;
+    background-size: cover;
+    background-position: center;
+     background-size: cover;
+    background-position: center;
+    margin: 0;
+    height: 100vh;
+  }
+  h2{
+    text-align: center;
+    color: #333;
+  }
+  table{
+    width:100%;
+    border-collapse:collapse;
+    background: white;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+th,td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+th{
+  background-color: #0099cc;
+  color: white;
+}
+button {
+  border: none;
+  padding: 6px 10px;
+border-radius: 4px;
+cursor: pointer;
+color: white;
+}
+.approve{
+  background-color: #28a745;}
+  .reject{ background-color: #dc3545;}
+  .delete{ background-color: #6c757d;}
+   
+ 
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: whitesmoke;
+}
+li{
+  float:right;
+}
+li a{
+  display: block;
+  color:grey;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+li a:hover{
+  background-color:pink;
+}
+</style>
+</head>
+
+<body>
+<nav>
+<ul>
+  <img src="bucket list logo.png" alt="" style="height:50px; margin-right: 80px;">
+<li>
+  <a href="payment.html"  >PAYMENTS</a></li>
+    <li><a href="reviews.html">REVIEWS</a></li>
+    <li><a href="bookings.html">BOOKINGS</a></li>
+  <li><a  href="login2.html"> LOGIN</a> </li>
+   <li><a href="dashboard.html"> DASHBOARD</a></li> 
+</ul>
+</nav>
+<h1 style="text-align: center; margin-top: 150;"> Admin-Travel Reviews </h1>
+<table>
+  <tr>
+<th>  User</th>
+<th>  Destination</th>
+<th>Rating</th>
+<th>Status</th>
+<th> Actions</th>
+ </tr>
+<tr> 
+  <td> Bhavti </td>
+<td> Bali </td>
+<td> 🌟🌟🌟🌟</td>
+<td> Approved </td>
+<td>
+  <button style="background:green;color:white;border:none;padding:5px 10px;border-radius:5px;cursor:pointer;"
+    onclick="approveReview('Bhavti')">Approve</button>
+
+  <button style="background:red;color:white;border:none;padding:5px 10px;border-radius:5px;cursor:pointer;"
+    onclick="rejectReview('Bhavti')">Reject</button>
+
+  <button style="background:gray;color:white;border:none;padding:5px 10px;border-radius:5px;cursor:pointer;"
+    onclick="deleteReview('Bhavti')">Delete</button>
+</td>
+
+</tr>
+<tr> 
+  <td> Denisha </td>
+<td> Dubai</td>
+<td> 🌟🌟🌟</td>
+<td> Pending </td>
+<td>
+  <button style="background:green;color:white;border:none;padding:5px 10px;border-radius:5px;cursor:pointer;"
+    onclick="approveReview('Bhavti')">Approve</button>
+
+  <button style="background:red;color:white;border:none;padding:5px 10px;border-radius:5px;cursor:pointer;"
+    onclick="rejectReview('Bhavti')">Reject</button>
+
+  <button style="background:gray;color:white;border:none;padding:5px 10px;border-radius:5px;cursor:pointer;"
+    onclick="deleteReview('Bhavti')">Delete</button>
+</td>
+
+</tr>
+
+  </tr>
+</table>
+<footer>
+        <p style="text-align: center; padding: 10px 0; background-color: skyblue: margin-top: 20px;">
+            &copy; 2024 Travel wishlist. All rights reserved.
+        </p>
+    </footer>
+
+ </body>
+ </html>

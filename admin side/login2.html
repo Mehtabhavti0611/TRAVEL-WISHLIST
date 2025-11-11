@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE-edge">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title> login page</title>
+  <link rel="stylesheet" href="02style.css">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <style>
+    
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  background-color: whitesmoke;
+}
+li{
+ margin: 0 10px;
+}
+li a{
+  display: block;
+  color:grey;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 3.0s;
+}
+li a:hover{
+  background-color:pink;
+  color:aliceblue;
+  border-radius:6px;
+}
+</style>
+  </head>
+  
+<body>
+  <nav>
+<ul>
+  <img src="bucket list logo.png" alt="" style="height:50px; margin-right: 80px;">
+<li>
+  <a href="payment.html"  >PAYMENTS</a></li>
+    <li><a href="reviews.html">REVIEWS</a></li>
+    <li><a href="bookings.html">BOOKINGS</a></li>
+  <li><a  href="login2.html"> LOGIN</a> </li>
+   <li><a href="dashboard.html"> DASHBOARD</a></li> 
+</ul>
+</nav>
+<div class="wrapper" style="margin-left: 50px; margin-bottom: 100px;">
+ 
+      <form onsubmit="return validateForm()">
+     <h2  style="text-align: center; margin-bottom: 10px; "> LOGIN </h2>
+           <div class="input-box">
+  <input type="text" id="username" placeholder="username">
+</div>
+<div class="input-box">
+  <input type="password" id="password" placeholder="password">
+</div>
+
+                <div class="remember-forgot">
+             <label> <input type="checkbox"> remember me  </label> <br> 
+             <a href="#"> forgot password?</a> <br> <br>
+            </div>
+            <button type="submit" class="btn" > login </button>
+            <div class="register-link"> <br> 
+                <p> Don't have an account?
+                <a href="#">Register </a> </p>
+              </form>
+                </div>
+                <footer>
+        <p style="text-align: center; padding: 10px 0; background-color: skyblue: margin-top: 20px;">
+            &copy; 2024 Travel wishlist. All rights reserved.
+        </p>
+    </footer>
+   
+   
+  <script>
+function validateForm() {
+  const username = document.getElementById("username").value.trim();
+  const password = document.getElementById("password").value.trim();
+
+  // 1️⃣ Check if fields are empty
+  if (username === "" || password === "") {
+    alert("All fields are required!");
+    return false;
+  }
+
+  // 2️⃣ Check password length
+  if (password.length < 8) {
+    alert("Password must be at least 8 characters long!");
+    return false;
+  }
+
+  // 3️⃣ Password pattern (must include uppercase, lowercase, number)
+  const passwordPattern = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d).+$/;
+  if (!passwordPattern.test(password)) {
+    alert("Password must contain uppercase, lowercase, and a number!");
+    return false;
+  }
+
+  // ✅ If everything is valid
+  alert("Login successful!");
+  return true;
+}
+</script>
+
+
+
+
+                </body>
+                </html>
+
+                

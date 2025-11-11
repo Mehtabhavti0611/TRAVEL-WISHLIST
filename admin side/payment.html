@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+
+<style>
+
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f9fb;
+    padding: 20px;
+    height:100vh;
+   }
+ .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    align-items: center;
+  }
+  .filter-bar input, .filter-bar select, .filter-bar button {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+  }
+  .filter-bar input[type="date"] {
+    min-width: 150px;
+  }
+  .filter-bar .search-box {
+    flex: 1;
+    min-width: 200px;
+  }
+  .filter-bar select {
+    min-width: 150px;
+  }
+  .filter-bar button {
+    background-color: #0077b6;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  .filter-bar button:hover {
+    background-color: #005f8a;
+  }
+  .reset-btn {
+    background-color: #d62828;
+  }
+  .reset-btn:hover {
+    background-color: #a71d1d;
+  }
+
+  /* Responsive (mobile view) */
+  @media (max-width: 600px) {
+    .filter-bar {
+      flex-direction: column;
+      align-items: stretch;
+    }
+    .filter-bar input, .filter-bar select, .filter-bar button {
+      width: 100%;
+    }
+  }
+
+    body {
+        font-family: Arial,  sans-serif;
+        background-color: aliceblue;
+        margin: 30px;
+        background: url('background.png') no-repeat;
+         background-size: cover;
+          background-position: center;
+   
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: whitesmoke;
+}
+li{
+  float:right;
+}
+li a{
+  display: block;
+  color:grey;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+li a:hover{
+  background-color:pink;
+}
+
+</style>
+</head>
+<body>
+<nav>
+    
+<ul>
+  <img src="bucket list logo.png" alt="" style="height:50px; margin-right: 80px;">
+<li>
+  <a href="payment.html"  >PAYMENTS</a></li>
+    <li><a href="reviews.html">REVIEWS</a></li>
+    <li><a href="bookings.html">BOOKINGS</a></li>
+  <li><a  href="login2.html"> LOGIN</a> </li>
+   <li><a href="dashboard.html"> DASHBOARD</a></li> 
+</ul>
+</nav> <br> 
+ 
+ <div class="container my-5">
+    <div class="accordion" id="dashboardAccordion">
+
+ <h1 style="text-align: center;">🌟PAYMENT STATUS 🌟 </h1>
+ <div id="collapseOne" class="accordion-collapse collapse show"
+         aria-labelledby="headingOne" data-bs-parent="#dashboardAccordion">
+          <div class="accordion-body">
+
+ <div class="d-flex justif-conten-around flex-wrap">
+    <div class="d-flex justify-content-around flex-wrap gap-4">
+
+    <div class="card" style="width: 20rem;">
+        
+        <div class="card-body text-center"> 
+            <h5 class="card-title"> TOTAL REVENUE.</h5>
+            <p class="card-text"> ₹3,20,000</p>
+      
+        <a href="total revenue.html"><button>CHECK</button></a>
+        </div>
+    </div> 
+
+
+      <div class="card" style="width:20rem;">
+        
+        <div class="card-body text-center"> 
+            <h5 class="card-title">PENDING PAYMENTS</h5>
+            <p class="card-text"> 12</p>
+          
+          <a href="pending payments.html"><button>CHECK</button></a>
+        </div>
+    </div>
+
+
+      <div class="card" style="width:20rem;">
+        
+        <div class="card-body text-center"> 
+            <h5 class="card-title"> SUCCESS PAYMENTS.</h5>
+            <p class="card-text"> 108</p>
+   
+            <a href="success payment.html"><button>CHECK</button></a>
+        </div>
+    </div> 
+    </div>
+  </div> <pre> </pre>
+ <div class="filter-bar">
+    <input type="text" class="search-box" placeholder="Search by Name ">
+    <select>
+      <option value="all">All Status</option>
+      <option value="success">Success</option>
+      <option value="pending">Pending</option>
+      <option value="failed">Failed</option>
+      <option value="refunded">Refunded</option>
+    </select>
+<input type="date">
+ <button>Filter</button>
+    <button class="reset-btn">Reset</button>
+  </div>
+<footer>
+        <p style="text-align: center; padding: 10px 0; background-color: skyblue: margin-top: 20px;">
+            &copy; 2024 Travel wishlist. All rights reserved.
+        </p>
+    </footer>
+
+</body>
+ </html>
+ 
+
+
+

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title> BOOKINGS</title>
+<style>
+    body{
+      font-family: Arial,  sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: url('Screenshot 2025-10-29 213526.png') no-repeat;
+    background-size: cover;
+    background-position: center;
+    height:100vh;}
+    .container{
+      background: whitesmoke;
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px
+      rgba(0,0,0,0.1);
+      width: 350px;
+      text-align: left;
+    }
+    h2{
+      margin-top: 20px;
+      color:#444;
+       display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 15px;
+    }
+    input{
+      width:100%;
+      padding:10px;
+      margin: 6px 0 16px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button{
+      width: 100%;
+      padding: 10px;
+      background-color: #009bbf;
+      color: white;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+
+    }
+    button:hover{
+      background-color: #007a9b;}
+      .help{
+        margin-top: 10px;
+        font-size: 13px 
+      }
+      .help a{
+        color: #009bbf;
+      text-decoration: none;      }
+      .help a:hover{
+        text-decoration: underline;
+      }
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  background-color: whitesmoke;
+}
+li{
+  float:right;
+}
+li a{
+  display: block;
+  color:grey;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+li a:hover{
+  background-color:pink;
+}
+</style>
+</head>
+<body>
+<nav>
+<ul>
+  <img src="bucket list logo.png" alt="" style="height:50px; margin-right: 80px;">
+<li>
+<li><a href="reviews.html"> REVIEWS</a></li> 
+  <li><a  href="my bookings.html" class="active"> MY BOOKINGS</a> </li>
+  <li>  <a href="sign in.html"  > SIGN IN</a></li>
+   <li> <a href="destination.html"> DESTINATIONS</a></li>
+         <li><a href="home01.html"> HOME </a></li>
+</ul>
+</nav>
+<style> 
+nav {
+  position: fixed;
+  top: 10px;
+
+  width:100%;
+}
+</style>
+<div class="container">
+  <h2> MY BOOKINGS</h2> <br> 
+  <form>
+    <label> RESERVATION NUMBER <span> *</span></label> 
+    <input type="text" required> <br>
+     <label>  NAME <span> *</span></label>
+    <input type="text" required> <br>
+     <label>DATE OF BIRTH <span> *</span></label>
+    <input type="text"  placeholder="dd/mm/yyyy" required><br> 
+    <button type="submit"> SIGN IN</button>
+  </form>
+     <footer>
+        <p style="text-align: center; padding: 10px 0; background-color: skyblue: margin-top: 20px;">
+            &copy; 2024 Travel wishlist. All rights reserved.
+        </p>
+    </footer>
+  </div>
+</body>
+</html>

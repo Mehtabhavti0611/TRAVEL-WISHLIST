@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title> Travel Bucket List</title>
+<style>
+  
+  body{
+    background: url('Screenshot 2025-10-29 213526.png') no-repeat;
+    background-size: cover;
+    background-position: center;
+    height:100vh;
+    overflow: auto;
+    }
+     ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      overflow: auto;
+      background-color: whitesmoke;
+    }
+li {
+      float: right;
+    }
+li a {
+      display: block;
+      color: grey;
+      text-align: center;
+      padding: 14px 16px;
+      text-decoration: none;
+    }
+   li a:hover {
+      background-color: pink;
+    }
+.content
+{
+  color: #00bcd4;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  color: white;
+  animation: fadeup 1.5s ease ease-in-out forwards;
+}
+h1{
+  color: #00bcd4;
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeup 1.5s ease-in-out forwards;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  
+
+}
+p{
+  color: #00d7f4;
+  font-size: 1.2rem;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeup 1.5s ease-in-out .4s forwards;
+   text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+@keyframes fadeup
+{
+  to{
+    opacity: 1; transform: translateY(0);}
+  }
+    </style>
+    </head>
+  
+    <body>
+      
+<nav>
+<ul>
+  <img src="bucket list logo.png" alt="" style="height:50px; margin-right: 80px;">
+<li><a href="reviews.html"> REVIEWS</a></li> 
+<li><a  href="my bookings.html"> MY BOOKINGS</a> </li>
+<li>  <a href="sign in.html"  > SIGN IN</a></li>
+<li> <a href="destination.html"> DESTINATIONS</a></li>
+<li><a href="home01.html" class="active"> HOME </a></li>
+</ul>
+</nav>
+<style>
+  nav {
+  position: fixed;
+  top: 10px;
+
+  width:100%;
+}
+.logo{
+  height:40px;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+  }
+  .home-btn
+  {
+    background-color: black;
+    color:#6A9FB5;;
+    border: none;
+    padding: 15px 40px;
+    font-size: 18px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+
+  }
+  .home-btn:hover{
+    background-color: white;
+    color: black;
+    border: 2px solid black;  }
+    
+  
+</style> 
+<div class="content">
+<h1 style="color: #6A9FB5;">TICK OFF YOUR TRAVEL DREAMS☑️</h1>
+<p style="color: #6A9FB5; "> From Dreams To Destinations🌍</p> <br> <br>
+ <a href="destination.html"><button class="home-btn" > Explore Now</button> <pre> </pre> </a>
+  <footer>
+        <p style="text-align: center; padding: 10px 0; background-color: skyblue: margin-top: 20px;">
+            &copy; 2024 Travel wishlist. All rights reserved.
+        </p>
+    </footer>
+
+</div>
+</body>
+</html>

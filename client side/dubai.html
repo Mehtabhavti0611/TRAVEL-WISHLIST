@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paris Page</title>
+<style>
+* {margin:0; padding:0; box-sizing:border-box;}
+body {
+  font-family:'Poppins',sans-serif;
+  overflow:auto;
+}
+
+/* 🎥 Video section */
+.video-container {
+  position:relative;
+  width:100%;
+  height:100vh;
+  overflow:auto;
+}
+.video-container video {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  position:absolute;
+  top:0; left:0;
+  z-index:0;
+}
+.overlay {
+  position:absolute;
+  top:0; left:0;
+  width:100%; height:100%;
+  background:linear-gradient(to bottom,rgba(0,0,0,0.2),rgba(0,0,0,0.8));
+  z-index:1;
+}
+.video-container h1 {
+  position:absolute;
+  top:15%;
+  left:50%;
+  transform:translateX(-50%);
+  color:#fff;
+  font-size:3rem;
+  text-shadow:0 0 15px rgba(0,0,0,0.7);
+  z-index:2;
+}
+
+/* ✨ Facts card on video */
+.facts {
+  position:absolute;
+  bottom:40px;
+  left:50%;
+  transform:translateX(-50%);
+  background:rgba(255,255,255,0.1);
+  backdrop-filter:blur(10px);
+  padding:25px 35px;
+  border-radius:20px;
+  color:#fff;
+  width:80%;
+  max-width:600px;
+  text-align:left;
+  z-index:3;
+  box-shadow:0 8px 30px rgba(0,0,0,0.3);
+}
+.facts h3 {text-align:center; color:#a5b4fc; margin-bottom:10px;}
+.facts li {margin:8px 0;}
+.btn {
+  display:block;
+  margin-top:15px;
+  text-align:center;
+  background:#5a67d8;
+  color:#fff;
+  padding:10px 22px;
+  border-radius:25px;
+  text-decoration:none;
+}
+.btn:hover {background:#434190;}
+</style>
+</head>
+<body>
+
+<div class="video-container">
+  <video autoplay muted loop>
+    <source src="46950-450094784_large.mp4" type="video/mp4">
+  </video>
+  <div class="overlay"></div>
+  <h1>DUBAI: The City of Gold ✨</h1>
+
+  <div class="facts">
+    
+    <h3>Places To Visit</h3>
+<ul>
+  <li>🏙️ Admire the stunning view from Burj Khalifa’s top floor</li>
+  <li>🏝️ Relax on the golden sands of Jumeirah Beach</li>
+  <li>🛍️ Explore the vibrant Souks and Dubai Mall</li>
+  <li>🐪 Go on a thrilling desert safari at sunset</li>
+  <li>🌃 Enjoy a magical evening at the Dubai Fountain show</li>
+</ul>
+
+    <a href="destination.html" class="btn">Back to Destinations</a>
+  </div>
+</div>
+<footer>
+        <p style="text-align: center; padding: 10px 0; background-color: skyblue: margin-top: 20px;">
+            &copy; 2024 Travel wishlist. All rights reserved.
+        </p>
+    </footer>
+
+
+</body>
+</html>
